@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T06:15:42.320198+13:00",
- "generated_nz": "01/02 06:15",
- "n_alerts_total": 8,
- "n_roads_total": 60,
+ "generated_at": "2027-01-02T12:27:52.710522+13:00",
+ "generated_nz": "01/02 12:27",
+ "n_alerts_total": 10,
+ "n_roads_total": 64,
  "alerts": [],
  "days": [
   {
